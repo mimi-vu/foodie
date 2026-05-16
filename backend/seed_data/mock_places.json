@@ -1,0 +1,566 @@
+[
+  {
+    "id": "p_lucia",
+    "name": "Lucia Pizza Bar",
+    "address": "84 Roscoe St, Bondi Beach NSW 2026",
+    "neighborhood": "Bondi Beach",
+    "latitude": -33.8915,
+    "longitude": 151.2767,
+    "cuisines": ["italian"],
+    "priceTier": 2,
+    "heroImageURL": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200",
+    "images": [
+      "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=1200",
+      "https://images.unsplash.com/photo-1571997478779-2adcbbe9ab2f?w=1200",
+      "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=1200"
+    ],
+    "rating": 4.7,
+    "socialMentions": 312,
+    "trendScore": 96,
+    "summary": "Wood-fired Roman-style pizza two blocks from the beach. The hot honey margherita is the dish that broke TikTok this month.",
+    "recommendedBy": ["@sydneyeatswithme", "@bondibites", "@thepizzaboy"],
+    "openingHoursToday": "5pm – 11pm",
+    "reels": [
+      {
+        "id": "r_lucia_1",
+        "source": "tiktok",
+        "externalURL": "https://www.tiktok.com/@sydneyeatswithme/video/7301234567890123456",
+        "thumbnailURL": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600",
+        "authorHandle": "@sydneyeatswithme",
+        "authorDisplayName": "Sydney Eats",
+        "caption": "The hot honey marg here is unreal 🍯🍕 #sydneyeats #bondi",
+        "viewCount": 1820000,
+        "likeCount": 214000,
+        "postedAt": "2025-10-28T18:14:00Z",
+        "aiSummary": "Creator raves about the hot honey margherita and the puffy Roman crust. Calls it 'the best slice in Sydney right now'.",
+        "mentionedDishIDs": ["d_lucia_honeymarg", "d_lucia_carbonara"]
+      },
+      {
+        "id": "r_lucia_2",
+        "source": "reels",
+        "externalURL": "https://www.instagram.com/reel/CzABCDEF123/",
+        "thumbnailURL": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600",
+        "authorHandle": "@bondibites",
+        "authorDisplayName": "Bondi Bites",
+        "caption": "POV: you finally tried the pizza everyone is talking about",
+        "viewCount": 642000,
+        "likeCount": 51200,
+        "postedAt": "2025-11-02T09:30:00Z",
+        "aiSummary": "Walks through three pies. Highest praise for the burrata starter and the nduja diavola.",
+        "mentionedDishIDs": ["d_lucia_burrata", "d_lucia_diavola"]
+      },
+      {
+        "id": "r_lucia_3",
+        "source": "tiktok",
+        "externalURL": "https://www.tiktok.com/@thepizzaboy/video/7305555555555555555",
+        "thumbnailURL": "https://images.unsplash.com/photo-1571997478779-2adcbbe9ab2f?w=600",
+        "authorHandle": "@thepizzaboy",
+        "authorDisplayName": "The Pizza Boy",
+        "caption": "Ranking every pizza in Bondi pt. 4 — this might be the new #1",
+        "viewCount": 980000,
+        "likeCount": 142000,
+        "postedAt": "2025-11-08T20:01:00Z",
+        "aiSummary": "Side-by-side ranking. Hot honey margherita comes out as #1 in Bondi.",
+        "mentionedDishIDs": ["d_lucia_honeymarg"]
+      }
+    ],
+    "dishes": [
+      { "id": "d_lucia_honeymarg", "name": "Hot Honey Margherita", "description": "San Marzano tomato, fior di latte, calabrian chilli honey", "priceCents": 2800, "currency": "AUD", "imageURL": "https://images.unsplash.com/photo-1604382355076-af4b0eb60143?w=600", "praiseQuote": "best slice in Sydney right now", "recommendationStrength": 5 },
+      { "id": "d_lucia_diavola", "name": "Nduja Diavola", "description": "Spicy nduja, roasted peppers, stracciatella", "priceCents": 3200, "currency": "AUD", "imageURL": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=600", "praiseQuote": "spicy in the best way", "recommendationStrength": 4 },
+      { "id": "d_lucia_burrata", "name": "Burrata & Peach", "description": "Stone fruit, basil oil, sourdough", "priceCents": 2400, "currency": "AUD", "imageURL": "https://images.unsplash.com/photo-1608897013039-887f21d8c804?w=600", "praiseQuote": "must order starter", "recommendationStrength": 4 },
+      { "id": "d_lucia_carbonara", "name": "Carbonara Pie", "description": "Guanciale, pecorino, black pepper, soft yolk", "priceCents": 3000, "currency": "AUD", "imageURL": "https://images.unsplash.com/photo-1612874742237-6526221588e3?w=600", "praiseQuote": null, "recommendationStrength": 3 }
+    ]
+  },
+  {
+    "id": "p_aoba",
+    "name": "Aoba Ramen",
+    "address": "412 Crown St, Surry Hills NSW 2010",
+    "neighborhood": "Surry Hills",
+    "latitude": -33.8842,
+    "longitude": 151.2138,
+    "cuisines": ["japanese"],
+    "priceTier": 2,
+    "heroImageURL": "https://images.unsplash.com/photo-1623341214825-9f4f963727da?w=1200",
+    "images": [
+      "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=1200",
+      "https://images.unsplash.com/photo-1591814468924-caf88d1232e1?w=1200"
+    ],
+    "rating": 4.6,
+    "socialMentions": 248,
+    "trendScore": 91,
+    "summary": "60-day aged tonkotsu, a 9-hour pork broth, and a karaage that food TikTokers keep flying interstate for.",
+    "recommendedBy": ["@ramenjamie", "@melb.eats", "@noodlenerd"],
+    "openingHoursToday": "12pm – 9:30pm",
+    "reels": [
+      {
+        "id": "r_aoba_1",
+        "source": "tiktok",
+        "externalURL": "https://www.tiktok.com/@ramenjamie/video/7298765432109876543",
+        "thumbnailURL": "https://images.unsplash.com/photo-1623341214825-9f4f963727da?w=600",
+        "authorHandle": "@ramenjamie",
+        "authorDisplayName": "Ramen Jamie",
+        "caption": "I flew from Melbourne for one bowl and it was worth it",
+        "viewCount": 2400000,
+        "likeCount": 318000,
+        "postedAt": "2025-10-19T13:22:00Z",
+        "aiSummary": "Black garlic tonkotsu is the standout. Praises the chashu and 7-minute egg.",
+        "mentionedDishIDs": ["d_aoba_blackgarlic", "d_aoba_chashu"]
+      },
+      {
+        "id": "r_aoba_2",
+        "source": "reels",
+        "externalURL": "https://www.instagram.com/reel/CzGHIJKL456/",
+        "thumbnailURL": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=600",
+        "authorHandle": "@noodlenerd",
+        "authorDisplayName": "Noodle Nerd",
+        "caption": "9 hour broth. you can taste every minute.",
+        "viewCount": 510000,
+        "likeCount": 44000,
+        "postedAt": "2025-11-04T19:11:00Z",
+        "aiSummary": "Focuses on the broth depth and karaage side. Says the karaage 'might be better than the ramen'.",
+        "mentionedDishIDs": ["d_aoba_karaage", "d_aoba_blackgarlic"]
+      }
+    ],
+    "dishes": [
+      { "id": "d_aoba_blackgarlic", "name": "Black Garlic Tonkotsu", "description": "9hr pork broth, mayu oil, chashu, ajitama", "priceCents": 2400, "currency": "AUD", "imageURL": "https://images.unsplash.com/photo-1623341214825-9f4f963727da?w=600", "praiseQuote": "you can taste every minute", "recommendationStrength": 5 },
+      { "id": "d_aoba_karaage", "name": "Yuzu Karaage", "description": "Boneless thigh, yuzu kosho mayo", "priceCents": 1600, "currency": "AUD", "imageURL": "https://images.unsplash.com/photo-1567620832903-9fc6debc209f?w=600", "praiseQuote": "might be better than the ramen", "recommendationStrength": 5 },
+      { "id": "d_aoba_chashu", "name": "Chashu Don", "description": "Slow-braised pork belly over rice, soft yolk", "priceCents": 1900, "currency": "AUD", "imageURL": "https://images.unsplash.com/photo-1591814468924-caf88d1232e1?w=600", "praiseQuote": null, "recommendationStrength": 3 }
+    ]
+  },
+  {
+    "id": "p_milkbar",
+    "name": "Marigold Milk Bar",
+    "address": "23 King St, Newtown NSW 2042",
+    "neighborhood": "Newtown",
+    "latitude": -33.8966,
+    "longitude": 151.1793,
+    "cuisines": ["cafe", "brunch"],
+    "priceTier": 2,
+    "heroImageURL": "https://images.unsplash.com/photo-1525610553991-2bede1a236e2?w=1200",
+    "images": [
+      "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=1200",
+      "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200"
+    ],
+    "rating": 4.5,
+    "socialMentions": 187,
+    "trendScore": 84,
+    "summary": "Pastel-pink retro milk bar serving thick miso caramel shakes and a fairy-bread French toast that every Sydney brunch creator has filmed this spring.",
+    "recommendedBy": ["@sydneybrunchclub", "@cafe.crawls"],
+    "openingHoursToday": "7am – 3pm",
+    "reels": [
+      {
+        "id": "r_milkbar_1",
+        "source": "reels",
+        "externalURL": "https://www.instagram.com/reel/CzMNOPQR789/",
+        "thumbnailURL": "https://images.unsplash.com/photo-1525610553991-2bede1a236e2?w=600",
+        "authorHandle": "@sydneybrunchclub",
+        "authorDisplayName": "Sydney Brunch Club",
+        "caption": "fairy bread french toast?? in this economy?? ✨",
+        "viewCount": 720000,
+        "likeCount": 88000,
+        "postedAt": "2025-10-30T08:45:00Z",
+        "aiSummary": "The fairy bread French toast is the show-stopper. Miso caramel shake also highly recommended.",
+        "mentionedDishIDs": ["d_milkbar_frenchtoast", "d_milkbar_misoshake"]
+      },
+      {
+        "id": "r_milkbar_2",
+        "source": "tiktok",
+        "externalURL": "https://www.tiktok.com/@cafe.crawls/video/7302222222222222222",
+        "thumbnailURL": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=600",
+        "authorHandle": "@cafe.crawls",
+        "authorDisplayName": "Cafe Crawls",
+        "caption": "Newtown brunch spots ranked — Marigold takes the crown",
+        "viewCount": 410000,
+        "likeCount": 38000,
+        "postedAt": "2025-11-06T10:02:00Z",
+        "aiSummary": "Compares 5 brunch spots in Newtown. Marigold wins overall, especially for the French toast.",
+        "mentionedDishIDs": ["d_milkbar_frenchtoast"]
+      }
+    ],
+    "dishes": [
+      { "id": "d_milkbar_frenchtoast", "name": "Fairy Bread French Toast", "description": "Brioche, condensed-milk custard, 100s & 1000s, freeze-dried strawberry", "priceCents": 2400, "currency": "AUD", "imageURL": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=600", "praiseQuote": "in this economy??", "recommendationStrength": 5 },
+      { "id": "d_milkbar_misoshake", "name": "Miso Caramel Shake", "description": "House soft serve, white miso caramel, malt", "priceCents": 1200, "currency": "AUD", "imageURL": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600", "praiseQuote": "thicker than my will to live", "recommendationStrength": 4 },
+      { "id": "d_milkbar_eggsando", "name": "Tamago Egg Sando", "description": "Triple-stack milk bread, bonito mayo", "priceCents": 1800, "currency": "AUD", "imageURL": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=600", "praiseQuote": null, "recommendationStrength": 3 }
+    ]
+  },
+  {
+    "id": "p_komi",
+    "name": "Komi Wine Bar",
+    "address": "5 Kellett St, Potts Point NSW 2011",
+    "neighborhood": "Potts Point",
+    "latitude": -33.8722,
+    "longitude": 151.2244,
+    "cuisines": ["mediterranean", "spanish", "fusion"],
+    "priceTier": 3,
+    "heroImageURL": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200",
+    "images": [
+      "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1200",
+      "https://images.unsplash.com/photo-1550547660-d9450f859349?w=1200"
+    ],
+    "rating": 4.8,
+    "socialMentions": 156,
+    "trendScore": 88,
+    "summary": "Candlelit natural-wine bar where the move is to share six small plates. The whipped cod's roe is the dish creators say 'ruined them for everywhere else'.",
+    "recommendedBy": ["@winegirlsyd", "@plates.with.pals"],
+    "openingHoursToday": "5pm – late",
+    "reels": [
+      {
+        "id": "r_komi_1",
+        "source": "tiktok",
+        "externalURL": "https://www.tiktok.com/@winegirlsyd/video/7299999999999999999",
+        "thumbnailURL": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600",
+        "authorHandle": "@winegirlsyd",
+        "authorDisplayName": "Wine Girl Syd",
+        "caption": "Date night at Komi — six plates, two bottles, no regrets",
+        "viewCount": 380000,
+        "likeCount": 41000,
+        "postedAt": "2025-10-24T20:18:00Z",
+        "aiSummary": "Walks through the menu. Whipped cod's roe and lamb skewers are the highlights.",
+        "mentionedDishIDs": ["d_komi_codroe", "d_komi_lamb"]
+      }
+    ],
+    "dishes": [
+      { "id": "d_komi_codroe", "name": "Whipped Cod's Roe", "description": "Smoked roe, charred sourdough, lemon", "priceCents": 1800, "currency": "AUD", "imageURL": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600", "praiseQuote": "ruined me for everywhere else", "recommendationStrength": 5 },
+      { "id": "d_komi_lamb", "name": "Cumin Lamb Skewers", "description": "Charcoal-grilled, urfa, yoghurt", "priceCents": 2600, "currency": "AUD", "imageURL": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=600", "praiseQuote": "char on these is unreal", "recommendationStrength": 4 },
+      { "id": "d_komi_octopus", "name": "Charred Octopus", "description": "Romesco, fennel, smoked paprika", "priceCents": 3200, "currency": "AUD", "imageURL": "https://images.unsplash.com/photo-1559847844-5315695dadae?w=600", "praiseQuote": null, "recommendationStrength": 3 }
+    ]
+  },
+  {
+    "id": "p_pho",
+    "name": "Pho Bac Saigon",
+    "address": "286 Illawarra Rd, Marrickville NSW 2204",
+    "neighborhood": "Marrickville",
+    "latitude": -33.9091,
+    "longitude": 151.1551,
+    "cuisines": ["vietnamese"],
+    "priceTier": 1,
+    "heroImageURL": "https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?w=1200",
+    "images": [
+      "https://images.unsplash.com/photo-1583032015879-e5022cb87c3b?w=1200"
+    ],
+    "rating": 4.7,
+    "socialMentions": 421,
+    "trendScore": 93,
+    "summary": "$18 24-hour broth pho that has been the unofficial winner of every 'best pho in Sydney' TikTok this year. Cash only. Worth it.",
+    "recommendedBy": ["@cheapeatssyd", "@phohunter", "@marrickvillemouth"],
+    "openingHoursToday": "10am – 9pm",
+    "reels": [
+      {
+        "id": "r_pho_1",
+        "source": "tiktok",
+        "externalURL": "https://www.tiktok.com/@phohunter/video/7301111111111111111",
+        "thumbnailURL": "https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?w=600",
+        "authorHandle": "@phohunter",
+        "authorDisplayName": "Pho Hunter",
+        "caption": "I tried every pho in Sydney so you don't have to. #1 is in Marrickville.",
+        "viewCount": 3100000,
+        "likeCount": 412000,
+        "postedAt": "2025-09-12T17:30:00Z",
+        "aiSummary": "Rates Pho Bac Saigon #1 across 22 spots. Says 'broth is so clean it's basically a hug'.",
+        "mentionedDishIDs": ["d_pho_dacbiet", "d_pho_bunbo"]
+      },
+      {
+        "id": "r_pho_2",
+        "source": "reels",
+        "externalURL": "https://www.instagram.com/reel/CzSTUVWX012/",
+        "thumbnailURL": "https://images.unsplash.com/photo-1583032015879-e5022cb87c3b?w=600",
+        "authorHandle": "@cheapeatssyd",
+        "authorDisplayName": "Cheap Eats Sydney",
+        "caption": "$18 and the best pho in town",
+        "viewCount": 890000,
+        "likeCount": 102000,
+        "postedAt": "2025-10-15T12:08:00Z",
+        "aiSummary": "Calls it the best value lunch in Sydney. Recommends adding extra brisket.",
+        "mentionedDishIDs": ["d_pho_dacbiet"]
+      }
+    ],
+    "dishes": [
+      { "id": "d_pho_dacbiet", "name": "Pho Dac Biet", "description": "House special — brisket, tendon, tripe, meatball, rare beef", "priceCents": 1800, "currency": "AUD", "imageURL": "https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?w=600", "praiseQuote": "broth is so clean it's basically a hug", "recommendationStrength": 5 },
+      { "id": "d_pho_bunbo", "name": "Bun Bo Hue", "description": "Spicy lemongrass beef noodle soup, pork knuckle", "priceCents": 1900, "currency": "AUD", "imageURL": "https://images.unsplash.com/photo-1583032015879-e5022cb87c3b?w=600", "praiseQuote": "lemongrass slap", "recommendationStrength": 4 },
+      { "id": "d_pho_rolls", "name": "Goi Cuon", "description": "Fresh prawn rice paper rolls, peanut sauce", "priceCents": 1200, "currency": "AUD", "imageURL": "https://images.unsplash.com/photo-1606851179645-31ef9e8b2cca?w=600", "praiseQuote": null, "recommendationStrength": 3 }
+    ]
+  },
+  {
+    "id": "p_taco",
+    "name": "Coyote Taqueria",
+    "address": "78 Foveaux St, Surry Hills NSW 2010",
+    "neighborhood": "Surry Hills",
+    "latitude": -33.8836,
+    "longitude": 151.2102,
+    "cuisines": ["mexican"],
+    "priceTier": 2,
+    "heroImageURL": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=1200",
+    "images": [
+      "https://images.unsplash.com/photo-1599974579688-8dbdd335c77f?w=1200"
+    ],
+    "rating": 4.6,
+    "socialMentions": 198,
+    "trendScore": 82,
+    "summary": "Nixtamalised tortillas pressed to order, $5 happy-hour margaritas, and a birria taco that's been on every Sydney creator's grid.",
+    "recommendedBy": ["@tacotuesdaysyd", "@spicy.amelia"],
+    "openingHoursToday": "4pm – 11pm",
+    "reels": [
+      {
+        "id": "r_taco_1",
+        "source": "tiktok",
+        "externalURL": "https://www.tiktok.com/@tacotuesdaysyd/video/7303333333333333333",
+        "thumbnailURL": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=600",
+        "authorHandle": "@tacotuesdaysyd",
+        "authorDisplayName": "Taco Tuesday Syd",
+        "caption": "the birria here is illegal",
+        "viewCount": 1100000,
+        "likeCount": 168000,
+        "postedAt": "2025-11-01T19:15:00Z",
+        "aiSummary": "Birria + consomé + extra cheese is the recommended order. Mentions $5 marg happy hour 4–6pm.",
+        "mentionedDishIDs": ["d_taco_birria"]
+      }
+    ],
+    "dishes": [
+      { "id": "d_taco_birria", "name": "Birria Quesotaco", "description": "Slow-braised beef, oaxaca cheese, side of consomé", "priceCents": 1100, "currency": "AUD", "imageURL": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=600", "praiseQuote": "the birria here is illegal", "recommendationStrength": 5 },
+      { "id": "d_taco_alpastor", "name": "Al Pastor", "description": "Spit-roasted pork, pineapple, salsa verde", "priceCents": 900, "currency": "AUD", "imageURL": "https://images.unsplash.com/photo-1599974579688-8dbdd335c77f?w=600", "praiseQuote": null, "recommendationStrength": 4 },
+      { "id": "d_taco_elote", "name": "Esquites Cup", "description": "Charred corn, lime mayo, queso fresco, tajin", "priceCents": 800, "currency": "AUD", "imageURL": "https://images.unsplash.com/photo-1604467794349-0b74285de7e7?w=600", "praiseQuote": "obsessed", "recommendationStrength": 4 }
+    ]
+  },
+  {
+    "id": "p_seabreeze",
+    "name": "Sea Breeze Oyster Bar",
+    "address": "3/120 Roscoe St, Bondi Beach NSW 2026",
+    "neighborhood": "Bondi Beach",
+    "latitude": -33.8910,
+    "longitude": 151.2782,
+    "cuisines": ["seafood"],
+    "priceTier": 3,
+    "heroImageURL": "https://images.unsplash.com/photo-1559339352-11d035aa65de?w=1200",
+    "images": [
+      "https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?w=1200"
+    ],
+    "rating": 4.5,
+    "socialMentions": 142,
+    "trendScore": 78,
+    "summary": "Sunset oysters and chablis on a tiny terrace. The crudo is what brought the food bloggers in.",
+    "recommendedBy": ["@oysterclub", "@bondibites"],
+    "openingHoursToday": "3pm – 10pm",
+    "reels": [
+      {
+        "id": "r_sea_1",
+        "source": "reels",
+        "externalURL": "https://www.instagram.com/reel/CzYZABCD234/",
+        "thumbnailURL": "https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600",
+        "authorHandle": "@oysterclub",
+        "authorDisplayName": "Oyster Club",
+        "caption": "$2 oysters until 5pm. say less.",
+        "viewCount": 520000,
+        "likeCount": 47000,
+        "postedAt": "2025-10-22T16:50:00Z",
+        "aiSummary": "$2 oyster happy hour 3–5pm. Kingfish crudo is the standout.",
+        "mentionedDishIDs": ["d_sea_oysters", "d_sea_crudo"]
+      }
+    ],
+    "dishes": [
+      { "id": "d_sea_oysters", "name": "Sydney Rock Oysters (½ doz)", "description": "Shucked to order, mignonette", "priceCents": 2400, "currency": "AUD", "imageURL": "https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600", "praiseQuote": "$2 oysters until 5pm. say less.", "recommendationStrength": 5 },
+      { "id": "d_sea_crudo", "name": "Kingfish Crudo", "description": "Ponzu, finger lime, cucumber", "priceCents": 2800, "currency": "AUD", "imageURL": "https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?w=600", "praiseQuote": "best crudo in Bondi", "recommendationStrength": 4 }
+    ]
+  },
+  {
+    "id": "p_baba",
+    "name": "Baba Levant",
+    "address": "61 Enmore Rd, Enmore NSW 2042",
+    "neighborhood": "Enmore",
+    "latitude": -33.8979,
+    "longitude": 151.1730,
+    "cuisines": ["middle_eastern"],
+    "priceTier": 2,
+    "heroImageURL": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=1200",
+    "images": [
+      "https://images.unsplash.com/photo-1542528180-1c2803fb6ec3?w=1200"
+    ],
+    "rating": 4.7,
+    "socialMentions": 209,
+    "trendScore": 86,
+    "summary": "A loud, lamb-shoulder-and-arak kind of place. The whole roasted cauliflower with tahini and pomegranate is the most-filmed dish in inner west right now.",
+    "recommendedBy": ["@enmoreeats", "@levantsyd"],
+    "openingHoursToday": "5pm – 11pm",
+    "reels": [
+      {
+        "id": "r_baba_1",
+        "source": "tiktok",
+        "externalURL": "https://www.tiktok.com/@enmoreeats/video/7304444444444444444",
+        "thumbnailURL": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600",
+        "authorHandle": "@enmoreeats",
+        "authorDisplayName": "Enmore Eats",
+        "caption": "lamb shoulder for the table 🥩 trust me",
+        "viewCount": 470000,
+        "likeCount": 39000,
+        "postedAt": "2025-10-26T19:40:00Z",
+        "aiSummary": "Recommends ordering lamb shoulder + cauliflower for two. Calls dips 'next-level'.",
+        "mentionedDishIDs": ["d_baba_lamb", "d_baba_cauli"]
+      }
+    ],
+    "dishes": [
+      { "id": "d_baba_lamb", "name": "Slow-Roasted Lamb Shoulder", "description": "Sumac, urfa, flatbread, pickles (serves 2–3)", "priceCents": 8500, "currency": "AUD", "imageURL": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600", "praiseQuote": "trust me", "recommendationStrength": 5 },
+      { "id": "d_baba_cauli", "name": "Whole Roasted Cauliflower", "description": "Tahini, pomegranate, dukkah", "priceCents": 2800, "currency": "AUD", "imageURL": "https://images.unsplash.com/photo-1542528180-1c2803fb6ec3?w=600", "praiseQuote": "the dish you film", "recommendationStrength": 5 },
+      { "id": "d_baba_dips", "name": "Dip Trio", "description": "Hummus, baba ganoush, muhammara, warm flatbread", "priceCents": 2200, "currency": "AUD", "imageURL": "https://images.unsplash.com/photo-1571197119282-7c4f1f1d8aac?w=600", "praiseQuote": null, "recommendationStrength": 4 }
+    ]
+  },
+  {
+    "id": "p_burger",
+    "name": "Goldie's Smash Burgers",
+    "address": "16 Glebe Point Rd, Glebe NSW 2037",
+    "neighborhood": "Glebe",
+    "latitude": -33.8812,
+    "longitude": 151.1894,
+    "cuisines": ["american"],
+    "priceTier": 1,
+    "heroImageURL": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=1200",
+    "images": [
+      "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?w=1200"
+    ],
+    "rating": 4.4,
+    "socialMentions": 277,
+    "trendScore": 80,
+    "summary": "Two-patty smash with American cheese, house pickles, and a soft potato bun. The sleeper hit is the $4 frozen pickle margarita.",
+    "recommendedBy": ["@burgermob", "@cheapeatssyd"],
+    "openingHoursToday": "11:30am – 10pm",
+    "reels": [
+      {
+        "id": "r_burger_1",
+        "source": "tiktok",
+        "externalURL": "https://www.tiktok.com/@burgermob/video/7306666666666666666",
+        "thumbnailURL": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600",
+        "authorHandle": "@burgermob",
+        "authorDisplayName": "Burger Mob",
+        "caption": "smash burger ranking ep 9 — Goldie's enters top 3",
+        "viewCount": 980000,
+        "likeCount": 121000,
+        "postedAt": "2025-11-09T18:00:00Z",
+        "aiSummary": "Ranks the double smash #3 in Sydney. Pickle marg is a 'must order'.",
+        "mentionedDishIDs": ["d_burger_double", "d_burger_pickle"]
+      }
+    ],
+    "dishes": [
+      { "id": "d_burger_double", "name": "Double Smash", "description": "Two beef patties, American cheese, house pickles, potato bun", "priceCents": 1600, "currency": "AUD", "imageURL": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600", "praiseQuote": "top 3 in Sydney", "recommendationStrength": 5 },
+      { "id": "d_burger_pickle", "name": "Frozen Pickle Margarita", "description": "Tequila, lime, dill brine slushie", "priceCents": 1400, "currency": "AUD", "imageURL": "https://images.unsplash.com/photo-1551024601-bec78aea704b?w=600", "praiseQuote": "must order", "recommendationStrength": 4 },
+      { "id": "d_burger_fries", "name": "Crinkle Fries", "description": "Beef fat, malt salt, ranch", "priceCents": 900, "currency": "AUD", "imageURL": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600", "praiseQuote": null, "recommendationStrength": 3 }
+    ]
+  },
+  {
+    "id": "p_thai",
+    "name": "Soi 38 Thai",
+    "address": "1/302 Cleveland St, Redfern NSW 2016",
+    "neighborhood": "Redfern",
+    "latitude": -33.8903,
+    "longitude": 151.2058,
+    "cuisines": ["thai"],
+    "priceTier": 2,
+    "heroImageURL": "https://images.unsplash.com/photo-1559314809-0d155014e29e?w=1200",
+    "images": [
+      "https://images.unsplash.com/photo-1559314809-0d155014e29e?w=1200"
+    ],
+    "rating": 4.6,
+    "socialMentions": 165,
+    "trendScore": 76,
+    "summary": "Bangkok street-food in a ten-seat shopfront. Khao soi is the one dish Sydney creators agree on this year.",
+    "recommendedBy": ["@spicy.amelia", "@redfern.feeds"],
+    "openingHoursToday": "12pm – 9pm",
+    "reels": [
+      {
+        "id": "r_thai_1",
+        "source": "tiktok",
+        "externalURL": "https://www.tiktok.com/@spicyamelia/video/7307777777777777777",
+        "thumbnailURL": "https://images.unsplash.com/photo-1559314809-0d155014e29e?w=600",
+        "authorHandle": "@spicy.amelia",
+        "authorDisplayName": "Spicy Amelia",
+        "caption": "khao soi appreciation post 🌶️🍜",
+        "viewCount": 410000,
+        "likeCount": 36000,
+        "postedAt": "2025-10-18T13:00:00Z",
+        "aiSummary": "Khao soi is a 10/10. Recommends ordering it 'Thai spicy' and adding the crispy chicken.",
+        "mentionedDishIDs": ["d_thai_khaosoi"]
+      }
+    ],
+    "dishes": [
+      { "id": "d_thai_khaosoi", "name": "Khao Soi Gai", "description": "Northern Thai curry noodles, crispy chicken thigh, pickled mustard", "priceCents": 2200, "currency": "AUD", "imageURL": "https://images.unsplash.com/photo-1559314809-0d155014e29e?w=600", "praiseQuote": "khao soi appreciation post", "recommendationStrength": 5 },
+      { "id": "d_thai_papaya", "name": "Som Tum", "description": "Green papaya salad, dried shrimp, peanuts", "priceCents": 1600, "currency": "AUD", "imageURL": "https://images.unsplash.com/photo-1572455024215-d18d40c0dfac?w=600", "praiseQuote": null, "recommendationStrength": 3 }
+    ]
+  },
+  {
+    "id": "p_dessert",
+    "name": "Sundae School",
+    "address": "44 Oxford St, Paddington NSW 2021",
+    "neighborhood": "Paddington",
+    "latitude": -33.8845,
+    "longitude": 151.2261,
+    "cuisines": ["dessert", "cafe"],
+    "priceTier": 2,
+    "heroImageURL": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=1200",
+    "images": [
+      "https://images.unsplash.com/photo-1551024506-0bccd828d307?w=1200"
+    ],
+    "rating": 4.5,
+    "socialMentions": 188,
+    "trendScore": 81,
+    "summary": "Soft serve in flavours like ube, miso butterscotch, and earl grey shortbread. The cookie sandwich is the photo every dessert creator is taking.",
+    "recommendedBy": ["@sweetsyd", "@dessertgirl"],
+    "openingHoursToday": "12pm – 11pm",
+    "reels": [
+      {
+        "id": "r_dessert_1",
+        "source": "reels",
+        "externalURL": "https://www.instagram.com/reel/CzEFGHIJ567/",
+        "thumbnailURL": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=600",
+        "authorHandle": "@sweetsyd",
+        "authorDisplayName": "Sweet Syd",
+        "caption": "miso butterscotch soft serve when??",
+        "viewCount": 690000,
+        "likeCount": 81000,
+        "postedAt": "2025-10-31T20:30:00Z",
+        "aiSummary": "Miso butterscotch + ube cookie sandwich is the dream order.",
+        "mentionedDishIDs": ["d_dessert_misoswirl", "d_dessert_sando"]
+      }
+    ],
+    "dishes": [
+      { "id": "d_dessert_misoswirl", "name": "Miso Butterscotch Swirl", "description": "Soft serve, salted miso butterscotch, malt crumb", "priceCents": 950, "currency": "AUD", "imageURL": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=600", "praiseQuote": "salty sweet perfect", "recommendationStrength": 5 },
+      { "id": "d_dessert_sando", "name": "Ube Cookie Sandwich", "description": "Ube soft serve between two warm chocolate-chip cookies", "priceCents": 1100, "currency": "AUD", "imageURL": "https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600", "praiseQuote": "the photo", "recommendationStrength": 4 }
+    ]
+  },
+  {
+    "id": "p_korean",
+    "name": "Banchan House",
+    "address": "9-11 Hay St, Haymarket NSW 2000",
+    "neighborhood": "Chinatown",
+    "latitude": -33.8794,
+    "longitude": 151.2046,
+    "cuisines": ["korean"],
+    "priceTier": 2,
+    "heroImageURL": "https://images.unsplash.com/photo-1583224994076-ae3a44d39c2c?w=1200",
+    "images": [
+      "https://images.unsplash.com/photo-1632557998765-43d5d6435a6e?w=1200"
+    ],
+    "rating": 4.6,
+    "socialMentions": 173,
+    "trendScore": 79,
+    "summary": "All-you-can-eat KBBQ for $48 with twelve banchan, including a kimchi pancake people are filming on the way out.",
+    "recommendedBy": ["@kbbqsyd", "@chinatown.eats"],
+    "openingHoursToday": "5pm – 12am",
+    "reels": [
+      {
+        "id": "r_kor_1",
+        "source": "tiktok",
+        "externalURL": "https://www.tiktok.com/@kbbqsyd/video/7308888888888888888",
+        "thumbnailURL": "https://images.unsplash.com/photo-1583224994076-ae3a44d39c2c?w=600",
+        "authorHandle": "@kbbqsyd",
+        "authorDisplayName": "KBBQ Syd",
+        "caption": "$48 AYCE KBBQ in CBD?? we ate for two hours",
+        "viewCount": 850000,
+        "likeCount": 96000,
+        "postedAt": "2025-11-03T19:20:00Z",
+        "aiSummary": "$48 AYCE — best value KBBQ in CBD. Pancake and marinated short rib are the highlights.",
+        "mentionedDishIDs": ["d_kor_galbi", "d_kor_pancake"]
+      }
+    ],
+    "dishes": [
+      { "id": "d_kor_galbi", "name": "Marinated Short Rib (Galbi)", "description": "Soy-pear marinade, sesame oil dip", "priceCents": 4800, "currency": "AUD", "imageURL": "https://images.unsplash.com/photo-1583224994076-ae3a44d39c2c?w=600", "praiseQuote": "we ate for two hours", "recommendationStrength": 5 },
+      { "id": "d_kor_pancake", "name": "Kimchi Pancake", "description": "Crispy edges, scallion, gochujang dip", "priceCents": 1800, "currency": "AUD", "imageURL": "https://images.unsplash.com/photo-1632557998765-43d5d6435a6e?w=600", "praiseQuote": null, "recommendationStrength": 4 }
+    ]
+  }
+]

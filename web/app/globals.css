@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body {
+    @apply bg-cream text-ink-900 font-sans;
+    font-feature-settings: "ss01", "cv11";
+  }
+  .display {
+    @apply font-display tracking-tighter;
+    font-feature-settings: "ss01", "ss02", "cv11";
+  }
+  .eyebrow {
+    @apply text-[11px] tracking-[0.16em] font-semibold uppercase text-ink-500;
+  }
+  ::selection {
+    background: #111;
+    color: #FAFAF7;
+  }
+}
+
+@layer utilities {
+  .hairline {
+    @apply border-ink-200;
+  }
+  .scroll-mask-r {
+    mask-image: linear-gradient(to right, black 88%, transparent 100%);
+  }
+}
+
+/* leaflet css imported inline by the map component */

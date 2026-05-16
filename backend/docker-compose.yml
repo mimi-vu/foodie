@@ -1,0 +1,43 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: foodie
+      POSTGRES_PASSWORD: foodie_dev_password
+      POSTGRES_DB: foodie
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    ports:
+      - "5433:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U foodie -d foodie"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build: .
+    environment:
+      DATABASE_URL: postgresql+psycopg://foodie:foodie_dev_password@db:5432/foodie
+      JWT_SECRET_KEY: ${JWT_SECRET_KEY:-dev-only-secret-please-change-in-production}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:3000,http://localhost:8081}
+      STRIPE_API_KEY: ${STRIPE_API_KEY:-}
+      STRIPE_WEBHOOK_SECRET: ${STRIPE_WEBHOOK_SECRET:-}
+      STRIPE_PRICE_FEATURED: ${STRIPE_PRICE_FEATURED:-}
+      STRIPE_PRICE_SPOTLIGHT: ${STRIPE_PRICE_SPOTLIGHT:-}
+      SUCCESS_URL: ${SUCCESS_URL:-http://localhost:3000/business/dashboard?upgrade=success}
+      CANCEL_URL: ${CANCEL_URL:-http://localhost:3000/business/dashboard?upgrade=cancel}
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - ./:/code
+    command: >
+      sh -c "alembic upgrade head &&
+             python seed.py &&
+             uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload"
+
+volumes:
+  pgdata:
